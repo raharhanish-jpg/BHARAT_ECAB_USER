@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/black"
+    tools:context=".View_More_Png_Booking_Sechuduel">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"/>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@color/orrange"
+        android:gravity="center_vertical"
+        android:id="@+id/relative">
+
+        <ImageView
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:id="@+id/back_press"
+            android:src="@drawable/left"
+            app:tint="@color/white"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Details Page"
+            android:layout_toRightOf="@+id/back_press"
+            android:layout_marginLeft="10dp"
+            android:textSize="18dp"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:fontFamily="serif"/>
+
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_below="@+id/relative"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="15dp"
+                android:textStyle="italic"
+                android:fontFamily="serif"
+                android:id="@+id/otp_get_details"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/nrml_bknd"
+                android:padding="12dp"
+                android:layout_marginTop="10dp">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="100dp"
+                    android:padding="20dp"
+                    android:layout_alignTop="@+id/ln"
+                    android:layout_alignBottom="@+id/ln"
+                    android:src="@drawable/pick_drop_card"
+                    android:layout_centerVertical="true"
+                    android:scaleType="centerCrop"
+                    android:id="@+id/dot_img"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_toRightOf="@+id/dot_img"
+                    android:layout_marginLeft="10dp"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical"
+                    android:id="@+id/ln">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pick Location"
+                        android:singleLine="true"
+                        android:textSize="13dp"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pari Chock Noida Sec 21"
+                        android:textSize="12dp"
+                        android:id="@+id/text_pick_location_details"
+                        android:textStyle="normal"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/black"
+                        android:layout_marginVertical="15dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Drop Location"
+                        android:singleLine="true"
+                        android:textSize="13dp"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Noida City Center Noida Sec 23"
+                        android:textSize="12dp"
+                        android:id="@+id/text_drop_location_details"
+                        android:textStyle="normal"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/dot_img"
+                    android:layout_marginTop="15dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pickup Date &amp; Time:  "
+                        android:singleLine="true"
+                        android:textSize="13dp"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Noida City Center Noida Sec 23"
+                        android:scrollHorizontally="true"
+                        android:textSize="12dp"
+                        android:id="@+id/text_time_date1"
+                        android:textStyle="normal"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/ln_cancel"
+                android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/nrml_bknd"
+                android:padding="12dp"
+                android:layout_marginTop="10dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="280dp"
+                    android:layout_centerHorizontal="true"
+                    android:id="@+id/car_img_details"
+                    android:layout_marginTop="-100dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/scorpio"/>
+                
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:weightSum="2"
+                   android:layout_marginTop="10dp"
+                   android:gravity="center_vertical"
+                   android:layout_below="@+id/car_img_details"
+                   android:id="@+id/ln1"
+                   android:orientation="horizontal">
+
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:text=""
+                       android:textStyle="bold"
+                       android:textSize="13dp"
+                       android:textColor="@color/black"
+                       android:fontFamily="serif"
+                       android:gravity="center_horizontal"
+                       android:id="@+id/car_type_details"
+                       android:layout_weight="1"/>
+
+
+
+                   <TextView
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:text=""
+                       android:textStyle="bold"
+                       android:id="@+id/price_details"
+                       android:textSize="13dp"
+                       android:textColor="@color/black"
+                       android:fontFamily="serif"
+                       android:gravity="center_horizontal"
+                       android:layout_weight="1"/>
+
+               </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/black"
+                    android:textSize="13dp"
+                    android:layout_below="@+id/ln1"
+                    android:layout_marginTop="10dp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:id="@+id/get_driver_name_details"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/black"
+                    android:textSize="13dp"
+                    android:layout_below="@+id/get_driver_name_details"
+                    android:layout_marginTop="10dp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:id="@+id/get_driver_number_details"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/black"
+                    android:textSize="13dp"
+                    android:layout_below="@+id/get_driver_number_details"
+                    android:layout_marginTop="10dp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:id="@+id/get_cab_number_details"/>
+
+
+            </RelativeLayout>
+            
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="10dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardElevation="5dp"
+                app:cardCornerRadius="10dp">
+                
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="12dp"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Base KM"
+                            android:textStyle="bold"
+                            android:textSize="15dp"
+                            android:textColor="@color/black"
+                            android:fontFamily="serif"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="122.6 KM"
+                            android:textStyle="italic"
+                            android:textSize="13dp"
+                            android:id="@+id/base_km_details"
+                            android:layout_centerVertical="true"
+                            android:layout_alignParentRight="true"
+                            android:textColor="@color/black"
+                            android:fontFamily="serif"/>
+
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Total KM"
+                            android:textStyle="bold"
+                            android:textSize="15dp"
+                            android:textColor="@color/black"
+                            android:fontFamily="serif"/>
+
+                        <TextView
+                            android:id="@+id/total_km_details"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:fontFamily="serif"
+                            android:text="122.6 KM"
+                            android:textColor="@color/black"
+                            android:textSize="13dp"
+                            android:textStyle="italic" />
+
+                    </RelativeLayout>
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Payment Balance"
+                            android:textStyle="bold"
+                            android:textSize="15dp"
+                            android:textColor="@color/black"
+                            android:fontFamily="serif"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="122.6 KM"
+                            android:textStyle="italic"
+                            android:textSize="13dp"
+                            android:layout_centerVertical="true"
+                            android:id="@+id/payment_balance_details"
+                            android:layout_alignParentRight="true"
+                            android:textColor="@color/black"
+                            android:fontFamily="serif"/>
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+                
+            </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/nrml_bknd"
+                android:padding="12dp"
+                android:visibility="gone"
+                android:id="@+id/linear_cancel_detauls"
+                android:orientation="vertical"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:text="If you cancel your booking more than 1 hour before the start time, the booking amount will be refunded in your wallet after deducting GST and applicable charges. If less than 1 hour remains before the booking start time, no refund will be issued."
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textSize="13dp"
+                    android:textStyle="normal"
+                    android:textColor="@color/black"
+                    android:fontFamily="serif"
+                    android:padding="12dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="15dp"
+                    android:weightSum="2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Refund Amount"
+                        android:textSize="15dp"
+                        android:textStyle="bold"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textSize="15dp"
+                        android:gravity="end"
+                        android:textStyle="normal"
+                        android:layout_weight="1"
+                        android:id="@+id/get_amt_cancel_layout_details"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="15dp"
+                    android:weightSum="2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Time Left"
+                        android:textSize="15dp"
+                        android:textStyle="bold"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:id="@+id/get_time_cancel_layout_details"
+                        android:textSize="15dp"
+                        android:gravity="end"
+                        android:textStyle="normal"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:id="@+id/ln_cancel_layout"
+                    android:layout_marginTop="15dp"
+                    android:weightSum="2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="GST Amount Diduct"
+                        android:textSize="15dp"
+                        android:textStyle="bold"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:id="@+id/get_gst_cancel_layout_details"
+                        android:textSize="15dp"
+                        android:gravity="end"
+                        android:textStyle="normal"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/black"
+                    android:layout_marginVertical="5dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/ln_totl"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="15dp"
+                    android:weightSum="2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Total Refund"
+                        android:textSize="15dp"
+                        android:textStyle="bold"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:id="@+id/get_total_cancel_layout_details"
+                        android:textSize="15dp"
+                        android:gravity="end"
+                        android:textStyle="normal"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textColor="@color/black"
+                        android:fontFamily="serif"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+</RelativeLayout>

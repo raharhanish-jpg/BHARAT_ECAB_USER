@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/transparent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginTop="15dp"
+        android:id="@+id/rltv"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/car1"
+            android:id="@+id/img"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:orientation="vertical"
+            android:layout_toLeftOf="@+id/ln1"
+            android:id="@+id/ln"
+            android:layout_toRightOf="@+id/img">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="Driver yet to be assign"
+                android:textColor="@color/black"
+                android:textSize="15dp"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:id="@+id/text_layout_booking_details2"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_marginTop="5dp"
+                android:text="Paid Online"
+                android:textColor="#3C3C3C"
+                android:textSize="13dp"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:id="@+id/text1_layout_booking_details2"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_marginTop="5dp"
+                android:text="03:35 pm, 23/04/2025"
+                android:textColor="#3C3C3C"
+                android:textSize="13dp"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:id="@+id/text2_layout_booking_details2"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_marginTop="5dp"
+                android:text="End OTP"
+                android:textColor="#3C3C3C"
+                android:textSize="13dp"
+                android:textStyle="normal"
+                android:fontFamily="serif"/>
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:orientation="vertical"
+            android:layout_alignParentRight="true"
+            android:id="@+id/ln1">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="Rs. 120"
+                android:textColor="@color/black"
+                android:textSize="15dp"
+                android:textStyle="normal"
+                android:layout_gravity="end"
+                android:fontFamily="serif"
+                android:id="@+id/text5_layout_booking_details2"/>
+
+        </LinearLayout>
+
+        <com.chaos.view.PinView
+            android:id="@+id/text3_layout_booking_details2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:itemCount="6"
+            app:itemHeight="35dp"
+            app:itemSpacing="8dp"
+            app:itemRadius="5dp"
+            android:textColor="@color/black"
+            android:textStyle="normal"
+            android:layout_below="@+id/ln"
+            android:textSize="15dp"
+            android:itemBackground="@drawable/pinview_bknd"
+            android:fontFamily="serif"
+            app:itemWidth="25dp"
+            style="@style/PinWidget.PinView"
+            android:gravity="center"
+            android:layout_toRightOf="@+id/img"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="10dp"
+            app:lineWidth="0.5dp"
+            android:singleLine="true"
+            android:inputType="number"/>
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@+id/rltv"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="80dp"
+        android:background="@color/black"/>
+
+</RelativeLayout>

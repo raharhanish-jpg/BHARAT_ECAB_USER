@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="yelow">#e6ba03</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FD0303</color>
+    <color name="green">#04FF0E</color>
+    <color name="bottom_nav_item_color">#FF6200EE</color>
+    <color name="orrange">#8BC34A</color>
+    <color name="dark_orrange">#050505</color>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/home"/>
+
+    <item android:id="@+id/plan_your_ride"
+        android:title="Plan Ride"
+        android:icon="@drawable/share_ride"/>
+
+    <item android:id="@+id/history"
+        android:title="Booking Details"
+        android:icon="@drawable/booking_details"/>
+
+    <item android:id="@+id/profile"
+        android:title="Settings"
+        android:icon="@drawable/account"/>
+
+</menu>

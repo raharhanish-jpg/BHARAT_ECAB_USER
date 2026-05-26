@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/black"
+    tools:context=".OTP_Png">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="275dp"
+        app:cardCornerRadius="15dp"
+        app:cardBackgroundColor="@color/orrange"
+        android:layout_marginTop="-15dp"
+        android:id="@+id/crd">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="20dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:src="@drawable/logo"
+                android:layout_centerVertical="true"
+                android:id="@+id/logo_img"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_toRightOf="@+id/logo_img"
+                android:layout_alignTop="@+id/logo_img"
+                android:layout_alignBottom="@+id/logo_img"
+                android:layout_marginLeft="20dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome To Duranto Cab"
+                    android:textSize="25dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"
+                    android:gravity="center_horizontal"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Register and Start your Trips"
+                    android:textSize="14dp"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="5dp"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"
+                    android:gravity="center_horizontal"/>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OTP"
+        android:textStyle="normal"
+        android:textColor="@color/black"
+        android:textSize="18dp"
+        android:fontFamily="serif"
+        android:layout_below="@+id/crd"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:id="@+id/login_text"/>
+
+    <com.chaos.view.PinView
+        android:id="@+id/otppin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:itemCount="4"
+        app:itemHeight="40dp"
+        app:itemRadius="10dp"
+        app:itemSpacing="15dp"
+        android:textColor="@color/black"
+        android:textStyle="normal"
+        android:layout_below="@+id/login_text"
+        android:textSize="15dp"
+        android:itemBackground="@drawable/nrml_bknd"
+        android:fontFamily="serif"
+        app:itemWidth="45dp"
+        style="@style/PinWidget.PinView"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        app:lineWidth="0.5dp"
+        android:singleLine="true"
+        android:inputType="number"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/otppin"
+        android:layout_marginHorizontal="25dp"
+        android:id="@+id/lnnn"
+        android:gravity="center"
+        android:layout_marginTop="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="If your OTP don't reach in "
+            android:textSize="15dp"
+            android:textStyle="normal"
+            android:textColor="#3C3E40"
+            android:fontFamily="serif"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="01:00"
+            android:textSize="15dp"
+            android:textStyle="normal"
+            android:textColor="#3C3E40"
+            android:id="@+id/timer"
+            android:fontFamily="serif"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Send Again"
+            android:textSize="15dp"
+            android:visibility="gone"
+            android:textStyle="normal"
+            android:textColor="#2196F3"
+            android:layout_marginLeft="10dp"
+            android:id="@+id/send_again_btn"
+            android:fontFamily="serif"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/login_btn_otp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/nrml_bknd"
+        android:backgroundTint="@color/dark_orrange"
+        android:fontFamily="serif"
+        android:gravity="center_horizontal"
+        android:padding="12dp"
+        android:text="Login"
+        android:textColor="@color/white"
+        android:textSize="15dp"
+        android:textStyle="normal" />
+
+</RelativeLayout>

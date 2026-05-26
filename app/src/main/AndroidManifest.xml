@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BHARAT_ECAB_USER"
+        tools:targetApi="31">
+        <activity
+            android:name=".Terms"
+            android:exported="false" />
+        <activity
+            android:name=".Payment_Png"
+            android:exported="false" />
+        <activity
+            android:name=".Wallet"
+            android:exported="false" />
+        <activity
+            android:name=".Allow_Location_Png"
+            android:exported="false" />
+        <activity
+            android:name=".View_More_Png_Booking_Sechuduel"
+            android:exported="false" />
+        <activity
+            android:name=".Plan_Eide_Png"
+            android:exported="false" />
+        <activity
+            android:name=".Edit_Profile_Png"
+            android:exported="false" />
+        <activity
+            android:name=".Full_Image_Png"
+            android:exported="false" />
+        <activity
+            android:name=".Ride_Near_You"
+            android:exported="false" />
+        <activity
+            android:name=".Booking_Detaills_Png"
+            android:exported="false" />
+        <activity
+            android:name=".Home_Png"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".Create_New_Account_Png"
+            android:exported="false" />
+        <activity
+            android:name=".OTP_Png"
+            android:exported="false" />
+        <activity
+            android:name=".Login_Png"
+            android:exported="false" />
+        <activity
+            android:name=".Register_SignUp_png"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBVMVyYOuV4L_B6DvxIkDmCJxvwUFPvZQg" />
+    </application>
+
+</manifest>

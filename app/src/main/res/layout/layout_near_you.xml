@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@android:color/transparent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/nrml_bknd"
+        android:padding="10dp"
+        android:layout_margin="10dp">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/car1"
+            android:id="@+id/img"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/img"
+            android:text="Sedan"
+            android:textStyle="normal"
+            android:textSize="15dp"
+            android:textColor="@color/black"
+            android:fontFamily="serif"
+            android:id="@+id/text_layout_ride_near_you"
+            android:layout_alignStart="@+id/img"
+            android:layout_alignEnd="@+id/img"
+            android:gravity="center"
+            android:singleLine="true"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_alignTop="@+id/img"
+            android:layout_toLeftOf="@+id/text3_layout_ride_near_you"
+            android:layout_alignBottom="@+id/text_layout_ride_near_you"
+            android:orientation="vertical"
+            android:layout_toRightOf="@+id/img"
+            android:paddingHorizontal="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Capacity-4"
+                android:textStyle="normal"
+                android:textSize="16dp"
+                android:textColor="@color/black"
+                android:id="@+id/text1_layout_ride_near_you"
+                android:fontFamily="serif"
+                android:gravity="center"
+                android:singleLine="true"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="7:38 PM, 6 mins away"
+                android:textStyle="normal"
+                android:id="@+id/text2_layout_ride_near_you"
+                android:textSize="13dp"
+                android:layout_marginTop="10dp"
+                android:textColor="#3C3C3C"
+                android:fontFamily="serif"
+                android:gravity="center"
+                android:singleLine="true"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rs. 500.00"
+            android:textStyle="normal"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:textSize="15dp"
+            android:layout_marginTop="10dp"
+            android:textColor="#3C3C3C"
+            android:id="@+id/text3_layout_ride_near_you"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:singleLine="true"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/black"
+    android:fitsSystemWindows="true"
+    android:layout_height="match_parent"
+    tools:context=".Create_New_Account_Png">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="275dp"
+        app:cardCornerRadius="15dp"
+        app:cardBackgroundColor="@color/orrange"
+        android:layout_marginTop="-15dp"
+        android:id="@+id/crd">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="20dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:src="@drawable/logo"
+                android:layout_centerVertical="true"
+                android:id="@+id/logo_img"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_toRightOf="@+id/logo_img"
+                android:layout_alignTop="@+id/logo_img"
+                android:layout_alignBottom="@+id/logo_img"
+                android:layout_marginLeft="20dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome To Duranto Cab"
+                    android:textSize="25dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"
+                    android:gravity="center_horizontal"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Register and Start your Trips"
+                    android:textSize="14dp"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="5dp"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"
+                    android:gravity="center_horizontal"/>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/scl_registration"
+        android:layout_below="@+id/crd">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create New Account"
+        android:textStyle="normal"
+        android:textColor="@color/black"
+        android:textSize="18dp"
+        android:fontFamily="serif"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:id="@+id/login_text"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:singleLine="true"
+                android:layout_below="@+id/login_text"
+                android:layout_marginTop="30dp"
+                android:layout_marginHorizontal="20dp"
+                android:background="@drawable/nrml_bknd"
+                android:hint="Name"
+                android:padding="12dp"
+                android:textColorHint="@color/black"
+                android:id="@+id/enter_name_registration"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Name"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:textSize="12dp"
+                android:fontFamily="serif"
+                android:background="@color/white"
+                android:layout_alignTop="@+id/enter_name_registration"
+                android:layout_alignStart="@+id/enter_name_registration"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="-8dp"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:singleLine="true"
+                android:fontFamily="serif"
+                android:layout_below="@+id/enter_name_registration"
+                android:layout_marginTop="30dp"
+                android:layout_marginHorizontal="20dp"
+                android:background="@drawable/nrml_bknd"
+                android:hint="Email ID"
+                android:padding="12dp"
+                android:textColorHint="@color/black"
+                android:id="@+id/enter_email_registration"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Email ID"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:textSize="12dp"
+                android:fontFamily="serif"
+                android:background="@color/white"
+                android:layout_alignTop="@+id/enter_email_registration"
+                android:layout_alignStart="@+id/enter_email_registration"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="-8dp"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:singleLine="true"
+                android:fontFamily="serif"
+                android:layout_below="@+id/enter_email_registration"
+                android:layout_marginTop="30dp"
+                android:layout_marginHorizontal="20dp"
+                android:background="@drawable/nrml_bknd"
+                android:hint="Address"
+                android:padding="12dp"
+                android:textColorHint="@color/black"
+                android:id="@+id/enter_address_registration"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Address"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:textSize="12dp"
+                android:fontFamily="serif"
+                android:background="@color/white"
+                android:layout_alignTop="@+id/enter_address_registration"
+                android:layout_alignStart="@+id/enter_address_registration"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="-8dp"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:maxLength="6"
+                android:inputType="number"
+                android:singleLine="true"
+                android:layout_below="@+id/enter_address_registration"
+                android:layout_marginTop="30dp"
+                android:layout_marginHorizontal="20dp"
+                android:background="@drawable/nrml_bknd"
+                android:hint="Pin Code"
+                android:padding="12dp"
+                android:textColorHint="@color/black"
+                android:id="@+id/enter_pin_registration"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pin Code"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:textSize="12dp"
+                android:fontFamily="serif"
+                android:background="@color/white"
+                android:layout_alignTop="@+id/enter_pin_registration"
+                android:layout_alignStart="@+id/enter_pin_registration"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="-8dp"/>
+
+            <CheckBox
+                android:layout_width="30dp"
+                android:layout_height="20dp"
+                android:layout_below="@+id/enter_pin_registration"
+                android:layout_marginTop="30dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="15dp"
+                android:id="@+id/checkbox"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="By creating an account you agree to your Terms of Service &amp; Privacy Policies"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:textSize="13dp"
+                android:layout_marginRight="110dp"
+                android:layout_toRightOf="@+id/checkbox"
+                android:layout_alignTop="@+id/checkbox"
+                android:id="@+id/terms_policy_text"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Create"
+                android:textSize="15dp"
+                android:textStyle="normal"
+                android:textColor="@color/white"
+                android:fontFamily="serif"
+                android:layout_below="@+id/terms_policy_text"
+                android:gravity="center_horizontal"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/nrml_bknd"
+                android:backgroundTint="@color/dark_orrange"
+                android:padding="12dp"
+                android:id="@+id/create_btn_registration"/>
+
+        </RelativeLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <ProgressBar
+        android:id="@+id/registration_progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        android:indeterminateTint="@color/dark_orrange" />
+
+</RelativeLayout>

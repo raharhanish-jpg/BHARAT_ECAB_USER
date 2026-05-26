@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Plan_Eide_Png"
+    android:fitsSystemWindows="true"
+    android:background="@color/black">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/relative_ride_near_you1"
+        android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@color/orrange"
+        android:gravity="center_vertical"
+        android:id="@+id/relative">
+
+        <ImageView
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:id="@+id/back_press"
+            android:src="@drawable/left"
+            app:tint="@color/white"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plan Your Ride"
+            android:layout_toRightOf="@+id/back_press"
+            android:layout_marginLeft="10dp"
+            android:textSize="18dp"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:fontFamily="serif"/>
+
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:id="@+id/scl_my_rout"
+        android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+    <com.example.bharat_ecab_user.CustomFrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="300dp">
+
+        <fragment
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:id="@+id/map"/>
+
+    </com.example.bharat_ecab_user.CustomFrameLayout>
+
+    <!-- From & To Fields -->
+
+
+        <AutoCompleteTextView
+            android:id="@+id/etFrom"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionNext"
+            android:layout_marginTop="12dp"
+            android:hint="Your Current Location"
+            android:background="@drawable/text_nrml_bknd"
+            android:padding="12dp"
+            android:fontFamily="serif"
+            android:textColorHint="#0180FF"
+            android:singleLine="true"
+            android:textSize="13dp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:inputType="text" />
+
+        <AutoCompleteTextView
+            android:id="@+id/etTo"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/text_nrml_bknd"
+            android:padding="12dp"
+            android:fontFamily="serif"
+            android:imeOptions="actionDone"
+            android:textSize="13dp"
+            android:singleLine="true"
+            android:layout_marginTop="12dp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:hint="To"
+            android:inputType="text" />
+
+    <TextView
+        android:id="@+id/btnFind"
+        android:text="Find Route"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/text_nrml_bknd"
+        android:backgroundTint="@color/orrange"
+        android:padding="12dp"
+        android:gravity="center"
+        android:textSize="15dp"
+        android:layout_marginHorizontal="100dp"
+        android:textStyle="normal"
+        android:fontFamily="serif"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:id="@+id/lnn_plane_ride"
+            android:orientation="vertical">
+
+
+    <!-- Rate & KM Fields -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <EditText
+            android:id="@+id/etRate"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/text_nrml_bknd"
+            android:padding="12dp"
+            android:fontFamily="serif"
+            android:singleLine="true"
+            android:hint="Passenger"
+            android:imeOptions="actionDone"
+            android:maxLength="2"
+            android:textSize="13dp"
+            android:textStyle="normal"
+            android:textColor="@color/black"
+            android:inputType="number" />
+
+
+
+    </LinearLayout>
+
+    <!-- Date & Time -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <TextView
+            android:id="@+id/etDate"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Pickup Date"
+            android:background="@drawable/text_nrml_bknd"
+            android:padding="12dp"
+            android:fontFamily="serif"
+            android:singleLine="true"
+            android:textSize="13dp"
+            android:textStyle="normal"
+            android:textColor="@color/black"
+            android:inputType="date" />
+
+        <Space
+            android:layout_width="8dp"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/etTime"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/text_nrml_bknd"
+            android:padding="12dp"
+            android:fontFamily="serif"
+            android:textSize="13dp"
+            android:textStyle="normal"
+            android:singleLine="true"
+            android:textColor="@color/black"
+            android:hint="Pickup Time"
+            android:inputType="time" />
+    </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:background="@drawable/text_nrml_bknd"
+                android:layout_marginTop="10dp"
+                android:id="@+id/select_car_type"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Car Type"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:textSize="13dp"
+                    android:layout_alignTop="@+id/dropdown_plan_ride"
+                    android:layout_alignBottom="@+id/dropdown_plan_ride"
+                    android:fontFamily="serif"
+                    android:gravity="center_vertical"
+                    android:id="@+id/car_type_text"/>
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/left"
+                    android:id="@+id/dropdown_plan_ride"
+                    android:layout_alignParentRight="true"
+                    android:rotation="270"/>
+
+                    <ImageView
+                        android:layout_width="25dp"
+                        android:layout_height="25dp"
+                        android:src="@drawable/left"
+                        android:id="@+id/dropdown_plan_ride1"
+                        android:visibility="gone"
+                        android:layout_alignParentRight="true"
+                        android:rotation="90"/>
+
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/car_drop_down"
+                    android:visibility="gone"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/option1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="10dp"
+                        android:fontFamily="serif"
+                        android:text="Mini"
+                        android:textSize="16dp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:id="@+id/option2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="10dp"
+                        android:text="Sedan"
+                        android:fontFamily="serif"
+                        android:textSize="16dp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:id="@+id/option3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="serif"
+                        android:padding="10dp"
+                        android:text="Suv"
+                        android:textSize="16dp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:id="@+id/option4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="10dp"
+                        android:fontFamily="serif"
+                        android:text="Innova Crysta"
+                        android:textSize="16dp"
+                        android:textColor="@android:color/black" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="10dp"
+                        android:id="@+id/option5"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Traveller"
+                            android:fontFamily="serif"
+                            android:textSize="16dp"
+                            android:textColor="@android:color/black" />
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/left"
+                            android:rotation="180"
+                            android:id="@+id/drop_down"
+                            android:layout_marginLeft="5dp"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="25dp"
+                            android:layout_marginTop="15dp"
+                            android:id="@+id/nestedSeaterOptions"
+                            android:visibility="gone"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/option9"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="10dp"
+                                android:fontFamily="serif"
+                                android:text="65 seater"
+                                android:textSize="16dp"
+                                android:textColor="@android:color/black" />
+
+                            <TextView
+                                android:id="@+id/option10"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="10dp"
+                                android:text="52 seater"
+                                android:fontFamily="serif"
+                                android:textSize="16dp"
+                                android:textColor="@android:color/black" />
+
+                            <TextView
+                                android:id="@+id/option11"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="serif"
+                                android:padding="10dp"
+                                android:text="17 seater"
+                                android:textSize="16dp"
+                                android:textColor="@android:color/black" />
+
+                            <TextView
+                                android:id="@+id/option12"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="10dp"
+                                android:fontFamily="serif"
+                                android:text="12 seater"
+                                android:textSize="16dp"
+                                android:textColor="@android:color/black" />
+
+
+
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+    <!-- Submit Button -->
+    <TextView
+        android:id="@+id/btnSubmit"
+        android:text="Confirm your Booking"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/text_nrml_bknd"
+        android:backgroundTint="@color/orrange"
+        android:padding="12dp"
+        android:gravity="center"
+        android:textSize="15dp"
+        android:textStyle="normal"
+        android:fontFamily="serif"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+</LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/plan_ride_progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_centerInParent="true"
+        android:indeterminateTint="@color/dark_orrange" />
+
+</RelativeLayout>
